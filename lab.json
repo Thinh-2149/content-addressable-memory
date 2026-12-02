@@ -1,0 +1,10 @@
+{
+  "slug": "content-addressable-memory",
+  "title": "Content-Addressable Memory",
+  "columns": [
+    "Operation",
+    "Query",
+    "Mask (hex)"
+  ],
+  "sampleCount": 4
+}
